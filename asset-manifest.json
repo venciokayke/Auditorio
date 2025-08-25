@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Auditorio/static/css/main.e6c13ad2.css",
+    "main.js": "/Auditorio/static/js/main.f28c934f.js",
+    "static/js/453.b0c76f4a.chunk.js": "/Auditorio/static/js/453.b0c76f4a.chunk.js",
+    "index.html": "/Auditorio/index.html",
+    "main.e6c13ad2.css.map": "/Auditorio/static/css/main.e6c13ad2.css.map",
+    "main.f28c934f.js.map": "/Auditorio/static/js/main.f28c934f.js.map",
+    "453.b0c76f4a.chunk.js.map": "/Auditorio/static/js/453.b0c76f4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f28c934f.js"
+  ]
+}
